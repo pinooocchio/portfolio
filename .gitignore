@@ -1,0 +1,19 @@
+# Dependencies & builds
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+
+# Local env files
+.env
+.env*.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Local AI agent skill folders
+.agents/
+.gemini/
+.impeccable/
+skills-lock.json
