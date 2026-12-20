@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Warm cream cotton paper rounded tile -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#F7F5F0" stroke="#DDD6C8" stroke-width="2" />
+  <!-- Royal fountain pen nib angled gracefully & optically centered -->
+  <g transform="translate(31.5 32.5) rotate(-45) translate(-32 -32)">
+    <!-- Nib silhouette -->
+    <path
+      d="M14 32 C22 25.5 31 20.5 41 19 L46 21 V43 L41 45 C31 43.5 22 38.5 14 32 Z"
+      fill="#1A3A8F"
+    />
+    <!-- Subtle inner highlight facet -->
+    <path
+      d="M16.5 32 C23.5 27 31 23 40 21.5 L40 27 C31.5 27.5 24 29.5 16.5 32 Z"
+      fill="#3562D4"
+      opacity="0.55"
+    />
+    <!-- Ink slit & breather hole -->
+    <line x1="15" y1="32" x2="31" y2="32" stroke="#F7F5F0" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="32.5" cy="32" r="3.4" fill="#F7F5F0" />
+    <!-- Grip collar accent -->
+    <rect x="46" y="22.5" width="4.5" height="19" rx="1.6" fill="#C9A24E" />
+  </g>
+</svg>
